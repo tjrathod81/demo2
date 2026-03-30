@@ -1,0 +1,45 @@
+.header {
+  width: 100%;
+  height: 64px;
+  background: #5E83AE;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 60px;
+  box-sizing: border-box;
+  border-bottom: 1px solid #e5e7eb;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+/* Logo */
+.logo {
+  font-size: 22px;
+  font-weight: 700;
+  cursor: pointer;
+  color: #111827;
+}
+
+/* Navigation */
+.nav-links {
+  display: flex;
+  gap: 14px;
+}
+
+/* Nav buttons */
+.nav-links button {
+  background: transparent;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 999px;
+  font-size: 14px;
+  cursor: pointer;
+  color: #374151;
+  transition: background 0.25s ease, transform 0.15s ease;
+}
+/* Profile highlight */
+.profile-btn {
+  background: #4a6cf7;
+  color: white;
+}

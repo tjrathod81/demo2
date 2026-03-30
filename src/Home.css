@@ -1,0 +1,75 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* body*/
+body {
+  font-family: "Times New Roman", Times, serif;
+  background: #F9F5ED;
+  color: #242424;
+}
+
+
+/* MAIN CONTENT */
+.main-content {
+  width: 100vw;             
+  min-height: calc(100vh - 120px);
+  padding: 40px;
+  box-sizing: border-box;
+  position: relative;
+  z-index: 1;
+
+
+}
+
+/* TEXT SIZE FIX */
+.main-content h1 {
+  font-size: 48px;
+  margin-bottom: 12px;
+}
+
+.main-content p {
+  font-size: 18px;
+  margin-bottom: 24px;
+}
+
+/* BUTTON SPACING */
+.main-content button {
+  margin-right: 12px;
+  margin-top: 10px;
+}
+
+/* NAVBAR */
+.navbar {
+  width: 100vw;              /* FIX: was 100vh */
+  background: #4f6ef7;
+  padding: 18px 40px;
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.navbar h1 {
+  color: white;
+  font-size: 24px;
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+  font-size: 16px;
+}
+
+/* HERO SECTION (unused but safe) */
+.home-hero {
+  width: 100%;
+  background: #ffffff;
+  padding: 40px;
+  border-radius: 12px;
+  margin: 20px 0;
+  box-shadow: 0 0 12px rgba(0,0,0,0.08);
+  text-align: left;
+}
